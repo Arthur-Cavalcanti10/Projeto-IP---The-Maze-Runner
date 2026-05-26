@@ -1,0 +1,1 @@
+"""Lógica dos jogadores."""

@@ -1,0 +1,1 @@
+"""Camada de desenho do Maze Runner."""

@@ -1,0 +1,1 @@
+"""Pacote da base visual do Maze Runner."""
